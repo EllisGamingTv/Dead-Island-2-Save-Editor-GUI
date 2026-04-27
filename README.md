@@ -13,7 +13,7 @@ The goal of this project is to provide a reliable and easy-to-use editor for cus
 
 ## Releases
 
-
+[Downloads](https://github.com/EllisGamingTv/Dead-Island-2-Save-Editor-GUI/releases)
 
 ## How to Use
 
